@@ -1,0 +1,261 @@
+{
+  "url": "https://example.com/",
+  "initial": "https://example.com/",
+  "checkedAt": "2026-12-14T17:25:51.593Z",
+  "status": 200,
+  "ttfb": 159,
+  "totalMs": 3202,
+  "bytes": 577,
+  "limited": false,
+  "dns": {
+    "addresses": [
+      "104.20.23.154",
+      "172.66.147.243"
+    ],
+    "ms": 37,
+    "ttl": 65,
+    "records": {
+      "AAAA": null,
+      "CNAME": null,
+      "NS": [
+        "hera.ns.cloudflare.com",
+        "elliott.ns.cloudflare.com"
+      ],
+      "MX": [
+        "0 "
+      ]
+    }
+  },
+  "cert": {
+    "issuer": "SSL Corporation",
+    "subject": "example.com",
+    "validFrom": "Nov 24 23:48:34 2026 GMT",
+    "validTo": "Feb 22 23:53:08 2027 GMT",
+    "daysLeft": 70,
+    "authorized": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384"
+  },
+  "redirects": [],
+  "contentType": "text/html; charset=utf-8",
+  "timings": {
+    "tcp": 50,
+    "tls": 52,
+    "download": 1
+  },
+  "encoding": "identity",
+  "security": [
+    {
+      "id": "https",
+      "name": "HTTPS",
+      "pass": true,
+      "detail": "https:",
+      "advice": "HTTPS kullan."
+    },
+    {
+      "id": "csp",
+      "name": "Content-Security-Policy",
+      "pass": false,
+      "detail": "",
+      "advice": "Komut dosyalarını sınırlandıran bir içerik politikası tanımla."
+    },
+    {
+      "id": "hsts",
+      "name": "Strict-Transport-Security",
+      "pass": false,
+      "detail": "",
+      "advice": "HTTPS üzerinde pozitif bir max-age belirle."
+    },
+    {
+      "id": "sniff",
+      "name": "X-Content-Type-Options",
+      "pass": false,
+      "detail": "",
+      "advice": "nosniff değerini kullan."
+    },
+    {
+      "id": "frame",
+      "name": "Çerçeve koruması",
+      "pass": false,
+      "detail": "",
+      "advice": "frame-ancestors ile sayfanı gömebilecek kaynakları sınırla."
+    },
+    {
+      "id": "referrer",
+      "name": "Referrer-Policy",
+      "pass": false,
+      "detail": "",
+      "advice": "Yönlendiren adresin paylaşımını sınırla."
+    },
+    {
+      "id": "permissions",
+      "name": "Permissions-Policy",
+      "pass": false,
+      "detail": "",
+      "advice": "Kullanılmayan tarayıcı izinlerini sınırla."
+    }
+  ],
+  "seo": [
+    {
+      "id": "title",
+      "name": "Sayfa başlığı",
+      "pass": true,
+      "detail": "Example Domain",
+      "advice": "Sayfaya özgü açıklayıcı bir başlık yaz."
+    },
+    {
+      "id": "description",
+      "name": "Meta açıklama",
+      "pass": false,
+      "detail": "",
+      "advice": "Arama sonuçları için sayfayı kısaca özetle."
+    },
+    {
+      "id": "canonical",
+      "name": "Canonical",
+      "pass": false,
+      "detail": "",
+      "advice": "Tercih edilen sayfa adresini belirt."
+    },
+    {
+      "id": "viewport",
+      "name": "Mobil görünüm",
+      "pass": true,
+      "detail": "width=device-width,initial-scale=1",
+      "advice": "Viewport genişliğini cihaz genişliğine ayarla."
+    },
+    {
+      "id": "h1",
+      "name": "Ana başlık",
+      "pass": false,
+      "detail": "0 H1",
+      "advice": "Tek ve açıklayıcı bir ana başlık kullan."
+    },
+    {
+      "id": "lang",
+      "name": "Sayfa dili",
+      "pass": true,
+      "detail": "en",
+      "advice": "HTML lang niteliğini tanımla."
+    },
+    {
+      "id": "alt",
+      "name": "Alt metni eksik görseller",
+      "pass": true,
+      "detail": "0 / 0",
+      "advice": "Anlamlı görsellere açıklama, dekoratif görsellere boş alt ekle."
+    },
+    {
+      "id": "robots",
+      "name": "Dizinleme kısıtı",
+      "pass": true,
+      "detail": "—",
+      "advice": "Dizinleme kısıtının amacına uygun olduğunu doğrula."
+    },
+    {
+      "id": "og",
+      "name": "Open Graph",
+      "pass": false,
+      "detail": "",
+      "advice": "Sosyal medya paylaşımları için og:title ekle."
+    }
+  ],
+  "html": {
+    "title": "Example Domain",
+    "description": "",
+    "canonical": null,
+    "viewport": "width=device-width,initial-scale=1",
+    "lang": "en",
+    "h1": 0,
+    "images": 0,
+    "missingAlt": 0,
+    "robots": "",
+    "og": "",
+    "scripts": 1,
+    "generator": null,
+    "styles": 0
+  },
+  "technologies": [
+    {
+      "name": "cloudflare",
+      "kind": "server",
+      "evidence": "server · cloudflare",
+      "estimated": false
+    },
+    {
+      "name": "Cloudflare",
+      "kind": "edge",
+      "evidence": "cf-ray",
+      "estimated": true
+    }
+  ],
+  "links": {
+    "depth": 1,
+    "limit": 8,
+    "requests": 0,
+    "partial": false,
+    "found": 0,
+    "items": [],
+    "broken": 0,
+    "unknown": 0
+  },
+  "labs": {
+    "mobile": {
+      "source": "Lighthouse",
+      "version": "13.8.0",
+      "device": "mobile",
+      "date": "2026-12-14T17:22:44.902Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 80
+      },
+      "metrics": {
+        "FCP": 928,
+        "Speed Index": 937,
+        "LCP": 928,
+        "TBT": 8,
+        "CLS": 0
+      }
+    },
+    "desktop": {
+      "source": "Lighthouse",
+      "version": "13.8.0",
+      "device": "desktop",
+      "date": "2026-12-14T17:22:51.345Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 80
+      },
+      "metrics": {
+        "FCP": 249,
+        "Speed Index": 353,
+        "LCP": 286,
+        "TBT": 0,
+        "CLS": 0
+      }
+    }
+  },
+  "lighthouse": {
+    "source": "Lighthouse",
+    "version": "13.8.0",
+    "device": "mobile",
+    "date": "2026-12-14T17:22:44.902Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 80
+    },
+    "metrics": {
+      "FCP": 928,
+      "Speed Index": 937,
+      "LCP": 928,
+      "TBT": 8,
+      "CLS": 0
+    }
+  }
+}

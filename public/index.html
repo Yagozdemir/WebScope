@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="WebScope • SEO, DNS, SSL, Lighthouse" />
+    <title>WebScope · Web sitesi analizi</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#scan"
+          ><img alt="" src="/logo.svg" width="38" height="38" /><span
+            >Web<span>Scope</span></span
+          ></a
+        >
+        <nav id="nav"></nav>
+        <div id="settings" class="actions"></div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero" id="hero">
+        <div class="field-grid" aria-hidden="true"></div>
+        <div id="waves" aria-hidden="true"></div>
+        <div id="sky" aria-hidden="true"><canvas id="earth"></canvas></div>
+        <div class="signature" lang="en">Web Intelligence</div>
+        <h1 id="headline"></h1>
+        <p id="intro"></p>
+        <form id="scan">
+          <div id="fields"></div>
+          <button id="submit" class="primary"></button>
+        </form>
+        <div class="scan-tools">
+          <div id="hint"></div>
+          <div id="options"></div>
+        </div>
+        <button id="motion" type="button" hidden></button>
+      </section>
+      <div role="status" aria-live="polite" id="message"></div>
+      <div id="stages" role="status"></div>
+      <section id="view"></section>
+    </main>
+    <footer class="wrap">
+      <span>WebScope <small>v0.5</small></span
+      ><span id="footer"></span>
+    </footer>
+  </body>
+</html>
