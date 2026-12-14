@@ -1,5 +1,7 @@
 # WebScope
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-WebScope-00E89D?style=for-the-badge&logo=render&logoColor=white)](https://webscope-sw1u.onrender.com)
+
 [![Checks](https://github.com/Yagozdemir/WebScope/actions/workflows/checks.yml/badge.svg)](https://github.com/Yagozdemir/WebScope/actions)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-00E89D?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved-FFB547)](LICENSE)
