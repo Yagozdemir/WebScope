@@ -277,7 +277,7 @@ if (
   createServer({
     requireLogin: process.env.WS_REQUIRE_LOGIN === "1",
     database: process.env.WS_DB || "./data/webscope.db",
-  }).listen(port, "127.0.0.1", () =>
-    console.log("WebScope " + ("http://127.0.0.1:" + port)),
+  }).listen(port, "http://127.0.0.1:10000", () =>
+    console.log("WebScope " + ("http://127.0.0.1:10000" + port)),
   );
 }
