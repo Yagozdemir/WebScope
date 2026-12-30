@@ -293,7 +293,7 @@ nav .selected,
     radial-gradient(ellipse at 71% 28%, #00e89d09, transparent 45%),
     radial-gradient(ellipse at 8% 78%, #00e89d06, transparent 36%);
 }
-@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 761px) {
   body:has(.hero:not([hidden], .compact)) .ambient:before {
     content: "";
     position: absolute;
@@ -3095,7 +3095,7 @@ h1 span:after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all{
   *,
   *::before,
   *::after {

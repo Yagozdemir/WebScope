@@ -8,7 +8,7 @@ const fits = async (page, width) => {
     await page.evaluate(() => document.documentElement.scrollWidth),
   ).toBeLessThanOrEqual(width);
 };
-test("sphere rotates, pauses, and respects the system motion preference", async ({
+test("sphere rotates, and pauses with the motion button", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
@@ -33,17 +33,6 @@ test("sphere rotates, pauses, and respects the system motion preference", async 
     page.getByRole("button", { name: "Animasyonları sürdür" }),
   ).toBeVisible();
   await page.locator("#motion").click();
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(page.locator("#motion")).toBeHidden();
-  await expect(page.locator("html")).toHaveAttribute("data-still", "");
-  await expect(page.locator(".metric .value [aria-hidden]")).toHaveCount(0);
-  expect(
-    await page.evaluate(
-      () =>
-        document.getAnimations().filter((a) => a.playState === "running")
-          .length,
-    ),
-  ).toBe(0);
 });
 test("all report panels, navigation, settings and account fit small screens in both languages", async ({
   page,
